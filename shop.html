@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONT AWESOME 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="icons.css">
+    <style>
+        .product img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        #featured>div.row.mx-auto.container>nav>ul>li.page-item.active>a {
+            background: #000;
+        }
+
+        #featured>div.row.mx-auto.container>nav>ul>li:nth-child(n):hover>a {
+            background: #ff5921;
+            color: #fff;
+        }
+
+        .pagination a {
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 fixed-top shadow-sm">
+        <div class="container">
+
+            <!-- Logo -->
+            <a href="index.html" class="navbar-brand">
+                <img src="/assets/logo1.png" alt="Logo" style="height: 45px;">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span><i id="bar" class="fa-solid fa-bars"></i></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+
+                    <!-- Cart Icon -->
+                    <li class="nav-item">
+                        <div class="cart-icon-container">
+                            <i class="fas fa-shopping-cart fa-lg" onclick="window.location.href='cart.html'"></i>
+                            <span id="cart-badge" class="cart-badge">0</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- FEATURED SECTION -->
+    <section id="featured" class="my-5 py-5 ">
+        <div class=" container mt-5 py-5">
+            <h2>Our Featured</h2>
+            <div class="hr"></div>
+            <p>Here you can check out our new products with fair price</p>
+        </div>
+
+        <div class="row mx-auto container">
+            <!-- product 1 -->
+            <div onclick="window.location.href='prod1.html'" class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/1.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Man's T Shirt</h5>
+                <h4 class="proPrice">$50</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <!-- product 2 -->
+            <div onclick="window.location.href='prod2.html' " class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/2.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">PrimeLeather Boots</h5>
+                <h4 class="proPrice">$77</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <!-- product 3 -->
+            <div onclick="window.location.href='prod3.html' " class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/3.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Travel Bag</h5>
+                <h4 class="proPrice">$83</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <!-- product 4 -->
+            <div onclick="window.location.href='prod4.html' " class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/4.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Sneakers</h5>
+                <h4 class="proPrice">$59</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/5.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Sneakers</h5>
+                <h4 class="proPrice">$95</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/6.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">PrimeLeather Boots</h5>
+                <h4 class="proPrice">$77</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/7.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Travel Bag</h5>
+                <h4 class="proPrice">$83</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/8.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Beanie Hat</h5>
+                <h4 class="proPrice">$59</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/9.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Sneakers</h5>
+                <h4 class="proPrice">$95</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/10.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">PrimeLeather Boots</h5>
+                <h4 class="proPrice">$77</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/11.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Travel Bag</h5>
+                <h4 class="proPrice">$83</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/12.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Beanie Hat</h5>
+                <h4 class="proPrice">$59</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/13.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <h5 class="proName">Sneakers</h5>
+                <h4 class="proPrice">$95</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/14.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">PrimeLeather Boots</h5>
+                <h4 class="proPrice">$77</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/15.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Travel Bag</h5>
+                <h4 class="proPrice">$83</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/16.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Beanie Hat</h5>
+                <h4 class="proPrice">$59</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/17.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Sneakers</h5>
+                <h4 class="proPrice">$95</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/18.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">PrimeLeather Boots</h5>
+                <h4 class="proPrice">$77</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/19.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Travel Bag</h5>
+                <h4 class="proPrice">$83</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <div class="product text-center col-lg-3 col-md-4 col-md-12">
+
+                <img class="img-fluid mb-3" src="/assets/shop/20.jpg" alt="featured">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h5 class="proName">Beanie Hat</h5>
+                <h4 class="proPrice">$59</h4>
+                <button class="buyBtn">BUY NOW</button>
+            </div>
+
+            <!-- PAGINATION -->
+            <nav aria-label="...">
+                <ul class="pagination mt-5">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item" aria-current="page">
+                        <a class="page-link" href="#">2</a>
+                    </li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">Next</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+     <footer class="mt-5 py-5">
+        <div class="row container mx-auto pt-5">
+            <div class="footerOne col-lg-3 col-md-6 col-12">
+                <img src="/assets/logo2.png" alt="logo" />
+                <p class="pt-3">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti
+                    qui laboriosam aspernatur velit vitae sapiente tempore esse labore
+                    dicta ex?
+                </p>
+            </div>
+
+            <div class="footerOne col-lg-3 col-md-6 col-12 mb-3">
+                <h5 class="pb-2">Featured</h5>
+                <ul class="text-uppercase list-unstyled">
+                    <li><a href="#">men</a></li>
+                    <li><a href="#">woman</a></li>
+                    <li><a href="#">boys</a></li>
+                    <li><a href="#">girls</a></li>
+                    <li><a href="#">new arrivals</a></li>
+                    <li><a href="#">shoes</a></li>
+                    <li><a href="#">clothes</a></li>
+                </ul>
+            </div>
+
+            <div class="footerOne col-lg-3 col-md-6 col-12 mb-3">
+                <h5 class="pb-2">Contect Us</h5>
+                <div class="text-uppercase">
+                    <h6>Address</h6>
+                    <p>ISLAMABAD, PAKISTAN</p>
+                </div>
+                <div class="text-uppercase">
+                    <h6>phone</h6>
+                    <p>(+92) 111-222333</p>
+                </div>
+                <div class="text-uppercase">
+                    <h6>email</h6>
+                    <p>info@store.com</p>
+                </div>
+            </div>
+
+            <div class="footerOne col-lg-3 col-md-6 col-12">
+                <h5 class="pb-2">Instagram</h5>
+                <div>
+                    <img class="img-fluid w-25 h-100 m-2" src="assets/insta/1.jpg" alt="" />
+                    <img class="img-fluid w-25 h-100 m-2" src="assets/insta/2.jpg" alt="" />
+                    <img class="img-fluid w-25 h-100 m-2" src="assets/insta/3.jpg" alt="" />
+                    <img class="img-fluid w-25 h-100 m-2" src="assets/insta/4.jpg" alt="" />
+                    <img class="img-fluid w-25 h-100 m-2" src="assets/insta/5.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright mt5">
+            <div class="row container mx-auto">
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <img src="assets/payment.png" alt="paymemt" />
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12 text-center mb-2">
+                    <p>rymo eCommerce @ 2025. All Rights Reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!--JS SECTION -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="cart.js"></script>
+
+    <script>
+        // Update cart badge on page load
+        document.addEventListener('DOMContentLoaded', updateCartBadge);
+    </script>
+
+
+</body>
+
+</html>
+
+</html>
